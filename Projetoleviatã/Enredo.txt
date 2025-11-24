@@ -1,0 +1,52 @@
+Título
+
+LEVIATÃ — Ecos da Ruptura
+
+Abertura Cinematográfica (texto)
+
+“No princípio, o mundo era sonho.
+Do sono das profundezas nasceu o Leviatã — o Primordial que moldou montanhas com pensamentos e mares com respirações.
+Por eras vivemos de sua Essência… até que fomos ambiciosos demais.
+O Ritual falhou. A realidade se partiu.
+Cada memória perdida virou monstro. Cada monstro que morre... aprende com você.
+Você despertou. Mas não está sozinho.”
+(Título: PROJETO LEVIATÃ — Ecos da Ruptura)
+
+Texto de Introdução (Novo Jogo)
+
+Você abre os olhos em uma câmara de pedra iluminada por runas azuis.
+Uma voz rouca aproxima-se: “Acorde… finalmente. Você não lembra, né? Isso é bom. Se lembrasse do que fez… seria pior para todos nós. Levante. A Ruptura está piorando. O Leviatã... está quase desperto.”
+falas iniciais  de NPCs}
+Zaeed (mentor)
+
+Falas:
+
+“Você voltou. Não exatamente inteiro — mas voltou.”
+
+“A Ruptura consome o mundo e borda sonhos com carne. Precisamos de você.”
+
+“Não confie em tudo que se parece com você.”
+
+Mara (cartógrafa)
+
+Falas:
+
+“Mapas mudam quando você não olha. Marque tudo.”
+
+“As fendas têm trilhas — nem todas são para humanos.”
+
+Kayn (forjador)
+
+Falas:
+
+“Fragmentos de sonhos reforjam lâminas. Traga o que encontrar.”
+
+“Não pergunte de onde vieram os materiais. Pergunte o que eles fazem em batalha.”
+
+Nêmesis (eco)
+
+Falas iniciais (aparece como sombra):
+
+“Você me treinou. Você me ensinou a atacar.”
+
+“Sou a sombra de tudo que você foi.”
